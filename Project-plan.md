@@ -48,14 +48,14 @@ For the correction of this assembly Illumina reads will be used. This will be do
 ### Differential expression analyses
 
 ## Time frame
-Table 1 shows a time frame table for the estimated times of each analysis and the planned days of running softwares/analyses. 
+Table 1 shows a time frame table for the estimated times of each analysis and the planned days of running softwares/analyses. The plan is to be done with running softwares on the data by 24/4, to then start analysing the data and have a good amount of time to interpret the results.
 
 _Table 1 - Time frame of the project_
 
 | Analysis | Estimated time | Days |
 |---|---|---|
+|Reads preprocessing - FastQC, Trimmomatic |3min, 10min (2 cores)| 5/4|
 |Genome assembly - Canu | 17h | 5/4, 11/4 |
-|Reads preprocessing - FastQC, Trimmomatic |3min, 10min (2 cores)| 11/4|
 |Assembly correction - Pilon | 30min (2 cores)| 11/4, 12/4|
 |Assembly quality assessment - MUMmerplot, DCFtools | 5min (1 core), 1h (1 core)| 12/4 |
 |Transcriptome assembly - Trinity|5.5h (4 cores)|12/4, 24/4|
@@ -71,8 +71,8 @@ _Table 2 - Milestones of the project_
 
 ||5/4|11/4|12/4|24/4|25/4|2/5|7/5|13/5|16/5|17/5|23/5|24/5|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+|Reads preprocessing||Done|
 |Genome assembly|||Done|
-|Reads preprocessing|||Done|
 |Assembly correction|||Done|
 |Assembly quality assessment|||Done|
 |Transcriptome assembly||||Done|
@@ -82,7 +82,7 @@ _Table 2 - Milestones of the project_
 |Biological interpretation of the results||||||||Done|
 
 ### Plan for long running times
-The plan for long running times is, for very long running times, to try and run the analyses over the night or the weekend. This to have more time to handle/prepare data and discuss different parameters of analysis during the labs. I'd like to take as much advantage of the lab assistants expertise of the softwares/analysis as possible. I will also take the time to log/document project events and what I have done. 
+The plan for long running times is, for very long running times, to try and run the analyses over the night or the weekend i.e by sending batch jobs. This to have more time to handle/prepare data and discuss different parameters of analysis during the labs. I'd like to take as much advantage of the lab assistants expertise of the softwares/analysis as possible. I will also take the time to log/document project events and what I have done. 
 
 One long running time will be the Genome assembly with Canu (estimated time 17h). During this time I will try to read about and discuss the upcoming analyses such as Pilon and DCFtools. This because I want to be prepared when it is time to run those softwares. If possible I will also try to do the preprocessing of the data in transcriptome analysis since this data is not involved in the genomic analysis. 
 
@@ -93,10 +93,15 @@ More generally my plan for long waiting times is to:
 
 
 ## Data management plan
+The data used in this project will be the real data from  the article ‘The draft genome of tropical fruit durian (_Durio zibethinus_)’ (Teh BT _et al._ Nat Genet. (2017))and will be taken from NCBI Sequence Read Archive (SRA). Even if it is just a part of the durian fruit genome that will be used in this project, the genome of an eukaryotic organism will require some space. This will be handled continuously as the project proceeds by managing the available space. Big data files will be compressed/made to soft links.
 
+The data will be stored and analysed in UPPMAX since UPPMAX offers large storage space and high computational power. The data will be stored in my UPPMAX home directory in different directories such that data, code and analysis are separated. E.g the data directory will contain directories; metadata, raw data and trimmed data so that these are never confused or mixed up and always on the same place. 
 
-- UPPMAX, directories, raw data etc. 
-- GitHub, code + wiki
+The analyses will be run at my home directory in UPPMAX
+using the working nodes. 
+
+All code written in the project will be hosted in GitHub. Github will also be the place where all documentation of analysis, methods and results will be gathered. I.e. GitHub will consist of commented code, all documentation related to the project and the project plan.  
+
 
 
 
