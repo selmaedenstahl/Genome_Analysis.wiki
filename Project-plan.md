@@ -55,17 +55,17 @@ _Table 1 - Time frame of the project_
 | Analysis | Estimated time | Days |
 |---|---|---|
 |Genome assembly - Canu | 17h | 5/4, 11/4 |
-|Reads preprocessing - FastQC, Trimmomatic |3min, 10min| 11/4|
-|Assembly correction - Pilon | 30min | 11/4, 12/4|
-|Assembly quality assessment - MUMmerplot, DCFtools | 5min, 1h | 12/4 |
-|Transcriptome assembly - Trinity|5.5h|12/4, 24/4|
-|Structural and functional annotation - Marker2 |12h, 6h| 25/4, 2/5|
-|RNA mapping - BWA, Tophat|1h, 5h| 2/5, 7/5|
-|Differential expression analyses- Htseq | 5min| 7/5|
+|Reads preprocessing - FastQC, Trimmomatic |3min, 10min (2 cores)| 11/4|
+|Assembly correction - Pilon | 30min (2 cores)| 11/4, 12/4|
+|Assembly quality assessment - MUMmerplot, DCFtools | 5min (1 core), 1h (1 core)| 12/4 |
+|Transcriptome assembly - Trinity|5.5h (4 cores)|12/4, 24/4|
+|Structural and functional annotation - Marker2 |12h (4 cores), 6h (4 cores)| 25/4, 2/5|
+|RNA mapping - BWA, Tophat|1h (2 cores), 5h (2 cores)| 2/5, 7/5|
+|Differential expression analyses- Htseq | 5min (1 core)| 7/5|
 
 
 ### Attention to checkpoints
-Table 2 shows the timeline and planned milestones in the project. As by right now the time after 13/5 are free from activities. This is to allow for unexpected events during the project, such as longer running times than estimated. 
+Table 2 shows the timeline and planned milestones in the project. As by right now the time after 13/5 are free from activities. This is to allow for unexpected events during the project, such as longer running times than estimated or need to redo a part of the lab. 
 
 _Table 2 - Milestones of the project_
 
@@ -93,6 +93,11 @@ More generally my plan for long waiting times is to:
 
 
 ## Data management plan
+
+
+- UPPMAX, directories, raw data etc. 
+- GitHub, code + wiki
+
 
 
 
