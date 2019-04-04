@@ -48,9 +48,29 @@ For the correction of this assembly Illumina reads will be used. This will be do
 ### Differential expression analyses
 
 ## Time frame
+Below follows a time frame table considering course checkpoints. 
+
+| Analysis | Estimated time | Days |
+|---|---|---|
+|Genome assembly - Canu | 17h | 5/4, 11/4 |
+|Reads preprocessing - FastQC, Trimmomatic |3min, 10min| 11/4|
+|Assembly correction - Pilon | 30min | 11/4, 12/4|
+|Assembly quality assessment - MUMmerplot, DCFtools | 5min, 1h | 12/4 |
+|Transcriptome assembly - Trinity|5.5h|12/4, 24/4|
+|Structural and functional annotation - Marker2 |12h, 6h| 25/4, 2/5|
+|RNA mapping - BWA, Tophat|1h, 5h| 2/5, 7/5|
+|Differential expression analyses- Htseq | 5min| 7/5|
+
+
 ### Attention to checkpoints
+
+|5/4|11/4|12/4|24/4|
 ### Plan for long running times
 
 ## Data management plan
+
+
+
+
 
 
