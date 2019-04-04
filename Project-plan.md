@@ -39,7 +39,7 @@ Different softwares and analyses will be applied for the different stages/parts 
 ### Genome assembly
 For the genome assembly the software **Canu** will be applied. As the data that is going to be used for the assembly is PacBio single molecule long-reads Canu was the choice of software since it is an assembler that is designed for long-read sequences. 
 
-For the correction of this assembly Illumina reads will be used. This will be done by **Pilon** as it uses short reads alignment and long reads assemblies to look for inconsistencies
+For the correction of this assembly Illumina reads will be used. This will be done by **Pilon** as it uses short reads alignment and long reads assemblies to look for inconsistencies in assembly.
 
 ### Assembly quality assessment
 ### Structural and functional annotation
@@ -48,7 +48,9 @@ For the correction of this assembly Illumina reads will be used. This will be do
 ### Differential expression analyses
 
 ## Time frame
-Below follows a time frame table considering course checkpoints. 
+Table 1 shows a time frame table for the estimated times of each analysis and the planned days of running softwares/analyses. 
+
+_Table 1 - Time frame of the project_
 
 | Analysis | Estimated time | Days |
 |---|---|---|
@@ -63,8 +65,23 @@ Below follows a time frame table considering course checkpoints.
 
 
 ### Attention to checkpoints
+Table 2 shows the timeline and planned milestones in the project. As by right now the time after 13/5 are free from activities. This is to allow for unexpected events during the project, such as longer running times than estimated. 
 
-|5/4|11/4|12/4|24/4|
+_Table 2 - Milestones of the project_
+
+||5/4|11/4|12/4|24/4|25/4|2/5|7/5|13/5|16/5|17/5|23/5|24/5|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|Genome assembly|||Done|
+|Reads preprocessing|||Done|
+|Assembly correction|||Done|
+|Assembly quality assessment|||Done|
+|Transcriptome assembly||||Done|
+|Annotation||||||Done|
+|RNA mapping|||||||Done|
+|Differential expression analyses|||||||Done|
+|Biological interpretation of the results||||||||Done|
+
+
 ### Plan for long running times
 
 ## Data management plan
