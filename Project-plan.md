@@ -86,7 +86,7 @@ The plan for long running times is, for very long running times, to try and run 
 
 One long running time will be the Genome assembly with Canu (estimated time 17h). During this time I will try to read about and discuss the upcoming analyses such as Pilon and DCFtools. This because I want to be prepared when it is time to run those softwares. If possible I will also try to do the preprocessing of the data in transcriptome analysis since this data is not involved in the genomic analysis. 
 
-More generally my plan for waiting for analysis to be finished is to:
+More generally my plan for long waiting times is to:
 - look into/understand upcoming analyses in the project
 - document how I have done analysis/methods and project progression
 - start preparing data for next analysis
