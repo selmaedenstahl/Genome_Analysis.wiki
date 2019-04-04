@@ -81,8 +81,10 @@ _Table 2 - Milestones of the project_
 |Differential expression analyses|||||||Done|
 |Biological interpretation of the results||||||||Done|
 
-
 ### Plan for long running times
+The plan for long running times is, for very long running times, to try and run the analyses over the night or the weekend. This to have more time to handle/prepare data and discuss different parameters of analysis during the labs. I'd like to take as much advantage of the lab assistants expertise of the softwares/analysis as possible. 
+
+One long running time will be the Genome assembly with Canu (estimated time 17h). During this time I will try to read about and discuss the upcoming analyses such as Pilon and DCFtools. This because I want to be prepared when it is time to run those softwares. If possible I will also try to do the preprocessing of the data in transcriptome analysis since this data is not involved in the genomic analysis. 
 
 ## Data management plan
 
