@@ -54,13 +54,14 @@ _Table 1 - Time frame of the project_
 
 | Analysis | Estimated time | Days |
 |---|---|---|
-|Reads preprocessing - FastQC, Trimmomatic |3min, 10min (2 cores)| 5/4|
+|Reads preprocessing - FastQC, Trimmomatic |3min, 10min (2 cores)| 12/4|
 |Genome assembly - Canu | 17h | 5/4, 11/4 |
+|Alignment - BWA | 1h (2 cores)| 12/4 |
 |Assembly correction - Pilon | 30min (2 cores)| 11/4, 12/4|
 |Assembly quality assessment - MUMmerplot, DCFtools | 5min (1 core), 1h (1 core)| 12/4 |
 |Transcriptome assembly - Trinity|5.5h (4 cores)|12/4, 24/4|
 |Structural and functional annotation - Marker2 |12h (4 cores), 6h (4 cores)| 25/4, 2/5|
-|RNA mapping - BWA, Tophat|1h (2 cores), 5h (2 cores)| 2/5, 7/5|
+|RNA mapping - Tophat| 5h (2 cores)| 2/5, 7/5|
 |Differential expression analyses- Htseq | 5min (1 core)| 7/5|
 
 
@@ -71,9 +72,10 @@ _Table 2 - Milestones of the project_
 
 ||5/4|11/4|12/4|24/4|25/4|2/5|7/5|13/5|16/5|17/5|23/5|24/5|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|Reads preprocessing||Done|
+|Reads preprocessing|||Done|
 |Genome assembly|||Done|
-|Assembly correction|||Done|
+|Alignment|||Done|
+|Assembly correction||||Done|
 |Assembly quality assessment|||Done|
 |Transcriptome assembly||||Done|
 |Annotation||||||Done|
