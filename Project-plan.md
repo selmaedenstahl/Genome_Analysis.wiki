@@ -72,11 +72,11 @@ _Table 2 - Milestones of the project_
 
 ||5/4|11/4|12/4|24/4|25/4|2/5|7/5|13/5|16/5|17/5|23/5|24/5|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|Reads preprocessing|||Done|
 |Genome assembly|||Done|
 |Alignment|||Done|
-|Assembly correction||||Done|
+|Assembly correction|||Done|
 |Assembly quality assessment|||Done|
+|Reads preprocessing||||Done|
 |Transcriptome assembly||||Done|
 |Annotation||||||Done|
 |RNA mapping|||||||Done|
