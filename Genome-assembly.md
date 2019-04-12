@@ -7,4 +7,4 @@ After reading about Canu I decided to perform the assembly using default paramet
 
 The required parameter "genomeSize" was set to 24m after finding information about the genome size of scaffold 11 on NCBI searching for durian WGS. Another parameter set was "-pacbio-raw" since I used PacBio that had no processing done to them. 
 
-The program was run using 4 cores and took ?h.  
+The program was run using 4 cores and took 12h,14min.  
