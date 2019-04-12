@@ -14,6 +14,10 @@ At home sick
 - The script was successfully committed and started running over the night.   
 - Next I started reading about the next steps in the project BWA and Trimmomatic to understand how to run the programs and what parameters to use. 
 
+## Friday 12/4-2019
+- Started with taking a look at the output from the Canu assembly that had been finished over the night. There were a lot of output files. Put the fasta output file could be identified as "pacbio_assembly_20190411_scaffold_11.contigs.fasta". 
+- BWA was run using the fasta output form the Canu assembly and the paired-end Illumina reads. This using a batch script that can be found under "batch-scripts" in GitHub. More information about the BWA analysis can be found under the Wiki page "Genome Assembly" under "BWA". 
+- After receiving the output file from BWA and reading about the Pilon assembly correction analysis, a batch script for the Pilon correction was written and started. 
 
 
 
