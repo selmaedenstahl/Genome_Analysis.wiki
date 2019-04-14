@@ -5,7 +5,7 @@ The program used for performing the genome assembly was Canu. This because the d
 
 After reading about Canu I decided to perform the assembly using default parameters. The default values does also vary in Canu depending on genome size and input data type. If that would not give a good result, I would try to run the program with adjusted parameters after discussing with the TAs. 
 
-The required parameter "genomeSize" was set to 24m after finding information about the genome size of scaffold 11 on NCBI searching for durian WGS. Another parameter set was "-pacbio-raw" since I used PacBio that had no processing done to them. 
+The required parameter "genomeSize" was set to 24m after finding information about the genome size of scaffold 11 on NCBI searching for durian WGS. Another parameter set was "-pacbio-raw" since I used PacBio reads that had no processing done to them. 
 
 The program was run using 4 cores and took 12h and 14min.  
 
