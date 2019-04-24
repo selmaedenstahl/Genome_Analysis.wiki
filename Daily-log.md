@@ -17,8 +17,11 @@ At home sick
 ## Friday 12/4-2019
 - Started with taking a look at the output from the Canu assembly that had been finished over the night. There were a lot of output files. Put the fasta output file could be identified as "pacbio_assembly_20190411_scaffold_11.contigs.fasta". 
 - BWA was run using the fasta output form the Canu assembly and the paired-end Illumina reads. This using a batch script that can be found under "batch-scripts" in GitHub. More information about the BWA analysis can be found under the Wiki page "Genome Assembly" under "BWA". 
-- After receiving the output file from BWA and reading about the Pilon assembly correction analysis, a batch script for the Pilon correction was written and started. More information about the Pilon analysis and the files/parameters used can be found under the Wiki page "Genome Assembly" under "Pilon".   
+- After receiving the output file from BWA and reading about the Pilon assembly correction analysis, a batch script for the Pilon correction was written and started. More information about the Pilon analysis and the files/parameters used can be found under the Wiki page "Genome Assembly" under "Pilon".
 
+# W. 17
+## Friday 24/4-2019
+- Started with organizing the 02_genome_assembly folder in Uppmax such that the results from the different analyses (canu, bra, pilon) were kept separately. 
 
 
 
