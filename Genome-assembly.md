@@ -22,14 +22,14 @@ The program was run using 2 cores and took 50min.
 ## Pilon
 The program Pilon was used for correction of the assembly. For this, the .sam file from the BWA output had to be converted to .bam. This was done by loading the module samtools and running following command: 
 Command for .sam to .bam:
-samtools view -S -b bwa_alignment.sam > bwa_alignment.bam
+- samtools view -S -b bwa_alignment.sam > bwa_alignment.bam
 
 After this, the alignments were sorted and indexed using the module samtools and following commands:
 Command for sorting:
-samtools sort bwa_alignment.bam -o bwa_alignment.sorted.bam
+- samtools sort bwa_alignment.bam -o bwa_alignment.sorted.bam
 
 Command for indexing:
-samtools index bwa_alignment.sorted.bam
+- samtools index bwa_alignment.sorted.bam
 
 After this the file was ready to be used in Pilon. The Pilon program was run using parameters --diploid and threads --4. The batch script for the run can be found under "batch_scripts" in GitHub. 
 
