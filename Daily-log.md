@@ -21,7 +21,7 @@ At home sick
 
 # W. 17
 ## Friday 24/4-2019
-- Started with organizing the 02_genome_assembly folder in Uppmax such that the results from the different analyses (canu, bra, pilon) were kept separately. 
-
+- Started with organizing the 02_genome_assembly folder in Uppmax such that the results from the different analyses (canu, bra, pilon) were kept separately.
+- I continued with taking a look at the output from the Pilon analysis which looked good. I decided to start with the preprocessing of RNA-seq using Trimmomatic before starting with the annotation of the genome assembly 
 
 
