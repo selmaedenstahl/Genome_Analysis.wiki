@@ -22,6 +22,8 @@ At home sick
 # W. 17
 ## Friday 24/4-2019
 - Started with organizing the 02_genome_assembly folder in Uppmax such that the results from the different analyses (canu, bra, pilon) were kept separately.
-- I continued with taking a look at the output from the Pilon analysis which looked good. I decided to start with the preprocessing of RNA-seq using Trimmomatic before starting with the annotation of the genome assembly 
+- I continued with taking a look at the output from the Pilon analysis which looked good. I decided to start with the preprocessing of RNA-seq using Trimmomatic before starting with the annotation of the genome assembly. By looking at the RNA reads I could see that we had two fastq files that needed trimming before transcriptome assembly. These were in the "untrimmed" file in the folder raw_data and were forward and reverse strands. 
+- I started with checking the quality of the reads before trimming by using FastQC. The command used on the transcriptome reads while standing in the raw_data folder was: "fastqc -o ~/genome_analyses/analyses/01_preprocessing/fastqc_raw/ SRR6040095_scaffold_11.1.fastq.gz SRR6040095_scaffold_11.2.fastq.gz"
 
+ 
 
