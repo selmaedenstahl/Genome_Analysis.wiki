@@ -12,7 +12,7 @@ The program was run using 4 cores and took 12h and 14min.
 ## BWA alignment
 
 After the assembly the program BWA was used to align the Illumina reads with the PacBio assembly.
-Command for creating index file in BWA:
+Command for creating index file in BWA: \n
 bwa index -a bwtsw /home/seed5004/genome_analyses/analyses/02_genome_assembly/pacbio_assembly_20190411_scaffold_11.contigs.fasta bwa_indexfile_20190412_scaffold_11
 
 For running the BWA a batch script was produced. The program was run with default parameters in mem, using the Illumina reads. The script can be found under "batch scripts" in GitHub. The output file from BWA was in the file format .sam. 
