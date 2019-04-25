@@ -20,10 +20,14 @@ At home sick
 - After receiving the output file from BWA and reading about the Pilon assembly correction analysis, a batch script for the Pilon correction was written and started. More information about the Pilon analysis and the files/parameters used can be found under the Wiki page "Genome Assembly" under "Pilon".
 
 # W. 17
-## Friday 24/4-2019
+## Wednesday 24/4-2019
 - Started with organizing the 02_genome_assembly folder in Uppmax such that the results from the different analyses (canu, bra, pilon) were kept separately.
 - I continued with taking a look at the output from the Pilon analysis which looked good. I decided to start with the preprocessing of RNA-seq using Trimmomatic before starting with the annotation of the genome assembly. By looking at the RNA reads I could see that we had two fastq files that needed trimming before transcriptome assembly. These were in the "untrimmed" file in the folder raw_data and were forward and reverse strands. 
-- I started with checking the quality of the reads before trimming by using FastQC. The command used on the transcriptome reads while standing in the raw_data folder was: "fastqc -o ~/genome_analyses/analyses/01_preprocessing/fastqc_raw/ SRR6040095_scaffold_11.1.fastq.gz SRR6040095_scaffold_11.2.fastq.gz"
+- I started with checking the quality of the reads before trimming by using FastQC. The command used on the transcriptome reads while standing in the raw_data folder was: "fastqc -o ~/genome_analyses/analyses/01_preprocessing/fastqc_raw/ SRR6040095_scaffold_11.1.fastq.gz SRR6040095_scaffold_11.2.fastq.gz". The result was put in the folder fastqc_raw under 01_preprocessing. The result was viewed by copying the html files to the local computer. 
 
+## Thursday 25/4-2019
+- I continued from yesterday by taking a look at FastQC result, and I could see that the reads already were of good quality and that the reads did not contain any adapter sequences. But I needed to remove some trailing low quality or N bases. 
+- I loaded the module Bioinf-tools and then the module Trimmomatic/0.36
+- I ran trimmomatic on the reverse and forward strand and with following parameters and following command:' java -jar /sw/apps/bioinfo/trimmomatic/0.36/rackham/trimmomatic-0.36.jar PE -threads 2 /home/seed5004/genome_analyses/data/raw_data/transcriptome/untrimmed/SRR6040095_scaffold_11.1.fastq.gz /home/seed5004/genome_analyses/data/raw_data/transcriptome/untrimmed/SRR6040095_scaffold_11.2.fastq.gz output_forward_paired_SRR6040095_scaffold_11.1.fastq.gz output_forward_upaired_SRR6040095_scaffold_11.1.fastq.gz output_reverse_paired_SRR6040095_scaffold_11.2.fastq.gz output_reverse_unpaired_SRR6040095_scaffold_11.2.fastq.gz LEADING:3 TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:36'. The result was put in the folder trimmomatic under the folder 01_preprocessing. 
+- After this FastQC was ran again on the output from trimmomatic to see if the quality of the reads had improved. It was run with the following command:' 
  
-
