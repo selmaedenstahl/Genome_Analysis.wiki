@@ -1,6 +1,6 @@
 # Information/reflections of the Genome assembly 
 
-## Running Canu
+## Canu
 The program used for performing the genome assembly was Canu. This because the data used were PacBio reads and Canu is an assembler designed for long-read sequences. By default, Canu corrects, trims and assemble the reads. Therefore I did not perform any pre-processing of the PacBio reads before running Canu. 
 
 After reading about Canu I decided to perform the assembly using default parameters. The default values does also vary in Canu depending on genome size and input data type. If that would not give a good result, I would try to run the program with adjusted parameters after discussing with the TAs. 
