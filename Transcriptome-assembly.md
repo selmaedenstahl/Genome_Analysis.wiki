@@ -23,6 +23,7 @@ Bowtie2 was run to index the reference genome provided from the genome assembly.
 For running Bowtie the modules 'Bioinformatics-tools' and 'bowtie2' was loaded. The command used to run the program was:
 - bowtie2-build /home/seed5004/genome_analyses/analyses/02_genome_assembly/pilon_correction/pilon_assembly_correction_scaffold_11.fasta /home/seed5004/genome_analyses/analyses/03_transcriptome_assembly/tophat_alignment/genome_assembly_index
 
+## Assembly
 ### TopHat
 TopHat was run to align the RNA-reads against the reference genome. The reads trimmed using Trimmomatic and the already trimmed reads that we were provided was put in the same folder. TopHat was then run on all the 9 forward and reverse read and the indexed reference genome. The batch script for running TopHat can be found under 'batch scripts'. 
 It was run using 4 cores and took 1h to run. The result was 9 .bam files. 
