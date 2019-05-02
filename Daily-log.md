@@ -39,5 +39,13 @@ At home sick
 - Now Trinity - RNA assembly was next. 
 
 ## Thursday 2/5-2019
-- Before being able to run Trinity, the .bam-files from the TopHat output needed to be sorted. 
+- Before being able to run Trinity, the .bam-files from the TopHat output needed to be merged and then sorted. This was done using the module samtools merge and samtools sort.
+
+The merging was done using following command:
+- samtools merge merged_tophat_output.bam tophat_out_SRR6040092_scaffold_11.1/accepted_hits.bam tophat_out_SRR6040093_scaffold_11.1/accepted_hits.bam tophat_out_SRR6040094_scaffold_11.1/accepted_hits.bam tophat_out_SRR6040095_scaffold_11.1/accepted_hits.bam tophat_out_SRR6040096_scaffold_11.1/accepted_hits.bam tophat_out_SRR6040097_scaffold_11.1/accepted_hits.bam tophat_out_SRR6156066_scaffold_11.1/accepted_hits.bam tophat_out_SRR6156067_scaffold_11.1/accepted_hits.bam tophat_out_SRR6156069_scaffold_11.1/accepted_hits.bam
+
+The sorting was done using following command:
+- samtools sort merged_tophat_output.bam -o sorted_merged_tophat_output.bam
+
+After this I tried to run Trinnity
  
