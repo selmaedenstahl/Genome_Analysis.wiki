@@ -31,4 +31,9 @@ At home sick
 - I ran trimmomatic on the reverse and forward strand and with following parameters and following command:' java -jar /sw/apps/bioinfo/trimmomatic/0.36/rackham/trimmomatic-0.36.jar PE -threads 2 /home/seed5004/genome_analyses/data/raw_data/transcriptome/untrimmed/SRR6040095_scaffold_11.1.fastq.gz /home/seed5004/genome_analyses/data/raw_data/transcriptome/untrimmed/SRR6040095_scaffold_11.2.fastq.gz output_forward_paired_SRR6040095_scaffold_11.1.fastq.gz output_forward_upaired_SRR6040095_scaffold_11.1.fastq.gz output_reverse_paired_SRR6040095_scaffold_11.2.fastq.gz output_reverse_unpaired_SRR6040095_scaffold_11.2.fastq.gz LEADING:3 TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:36'. The result was put in the folder trimmomatic under the folder 01_preprocessing. 
 - After this FastQC was ran again on the output from trimmomatic to see if the quality of the reads had improved.
 - Before the transcriptome assembly could be run, the RNA-reads needed to be mapped against the reference genome. For this I was going to use TopHat. But, before TopHat could be run the reference genome needed to be indexed. This was done using the module Bowtie2. The batch script including the command for indexing the reference genome can be found under 'batch scripts'. 
+
+# W. 17
+## Wednesday 1/2-2019
+- I moved the trimmed RNA-reads from Trimmomatic to the same directory as the already trimmed reads.
+- Continued with running TopHat using the indexed reference genome an all the trimmed RNA reads. In the script I used a loop with the help of one of the TAs. The script and command for running TopHat can be found under "batch scripts". The run used 4 cores and took 1h. 
  
