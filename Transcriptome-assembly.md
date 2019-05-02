@@ -24,5 +24,18 @@ For running Bowtie the modules 'Bioinformatics-tools' and 'bowtie2' was loaded. 
 - bowtie2-build /home/seed5004/genome_analyses/analyses/02_genome_assembly/pilon_correction/pilon_assembly_correction_scaffold_11.fasta /home/seed5004/genome_analyses/analyses/03_transcriptome_assembly/tophat_alignment/genome_assembly_index
 
 ### TopHat
-TopHat was run to align the RNA-reads against the reference genome. The reads trimmed using Trimmomatic and the already trimmed reads that we were provided was put in the same folder. TopHat was then run on all the 9 forward and reverse read and the indexed reference genome. 
-It was run using 4 cores and took 1h to run. The result was 9 .bam files with successful alignments. 
+TopHat was run to align the RNA-reads against the reference genome. The reads trimmed using Trimmomatic and the already trimmed reads that we were provided was put in the same folder. TopHat was then run on all the 9 forward and reverse read and the indexed reference genome. The batch script for running TopHat can be found under 'batch scripts'. 
+It was run using 4 cores and took 1h to run. The result was 9 .bam files. 
+
+For being able to run Trinity to assemble the reads these .bam files were merged and then sorted using the module samtools. 
+Command for merging the files:
+- samtools merge merged_tophat_output.bam tophat_out_SRR6040092_scaffold_11.1/accepted_hits.bam tophat_out_SRR6040093_scaffold_11.1/accepted_hits.bam tophat_out_SRR6040094_scaffold_11.1/accepted_hits.bam tophat_out_SRR6040095_scaffold_11.1/accepted_hits.bam tophat_out_SRR6040096_scaffold_11.1/accepted_hits.bam tophat_out_SRR6040097_scaffold_11.1/accepted_hits.bam tophat_out_SRR6156066_scaffold_11.1/accepted_hits.bam tophat_out_SRR6156067_scaffold_11.1/accepted_hits.bam tophat_out_SRR6156069_scaffold_11.1/accepted_hits.bam
+
+Command for sorting files:
+- samtools sort merged_tophat_output.bam -o sorted_merged_tophat_output.bam
+
+After this the the result was one merged and sorted .bam file that was ready to be used in Trinity. 
+
+### Trinity
+Trinity was run to assemble the RNA reads against the reference genome that were assembled in the genome assembly. Therefore Trinity was run in 'Genome guided' mode using .bam file output from TopHat. After talking to the TAs and reading in on Trinity the parameters was set to:
+
