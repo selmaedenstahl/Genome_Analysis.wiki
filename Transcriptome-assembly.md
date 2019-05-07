@@ -1,4 +1,5 @@
 # Information/reflections on the Transcriptome assembly
+This page contains information about the transcriptome assembly part of the project.
 
 ## Preprocessing
 ### FastQC
@@ -43,4 +44,5 @@ Trinity was run to assemble the RNA reads against the reference genome that were
 - --maxmemory 30G
 - --genome_guided_max_intron 10000, this was taken from the maximum intron length of the related species cotton
 - --CPU 4
+
 The batch script for the run can be found under 'batch scripts'. The analysis took 4h and 2 minutes. 
