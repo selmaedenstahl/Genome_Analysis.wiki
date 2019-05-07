@@ -51,5 +51,6 @@ The sorting was done using following command:
 
 ## Tuesday 7/5-2019
 - Trinity was run successfully and was finished after 4h.
-- Before running Maker I decided to remove some data from my home directory to create space for new files. I removed duplicated files that I created for FastQC. 
+- Before running Maker I decided to remove some data from my home directory to create space for new files. I removed duplicated files that I created for FastQC.
+- To get started with genome annotation and maker I followed this guide: https://reslp.github.io/blog/My-MAKER-Pipeline/. And created a batch script for step 1 in the pipeline. More information about the genome annotation and the different steps can be found under 'Annotation' in this Wiki.   
  
