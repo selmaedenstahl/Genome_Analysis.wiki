@@ -47,5 +47,9 @@ The merging was done using following command:
 The sorting was done using following command:
 "samtools sort merged_tophat_output.bam -o sorted_merged_tophat_output.bam"
 
-- After this I wrote a script for running Trinity. Trinity was run to do the RNA assembly against the reference genome. To read more about the transcriptome assembly and Trinity look in the folder 'Transcriptome assembly' here in this Wiki. 
+- After this I wrote a script for running Trinity. Trinity was run to do the RNA assembly against the reference genome. To read more about the transcriptome assembly and Trinity look in the folder 'Transcriptome assembly' here in this Wiki.
+
+## Tuesday 7/5-2019
+- Trinity was run successfully and was finished after 4h.
+- I started with taking a look at the output from Trinity 
  
