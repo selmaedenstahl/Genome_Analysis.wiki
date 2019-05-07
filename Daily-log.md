@@ -49,6 +49,7 @@ The sorting was done using following command:
 
 - After this I wrote a script for running Trinity. Trinity was run to do the RNA assembly against the reference genome. To read more about the transcriptome assembly and Trinity look in the folder 'Transcriptome assembly' here in this Wiki.
 
+# W. 19
 ## Tuesday 7/5-2019
 - Trinity was run successfully and was finished after 4h.
 - Before running Maker I decided to remove some data from my home directory to create space for new files. I removed duplicated files that I created for FastQC.
