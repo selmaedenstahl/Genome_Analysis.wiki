@@ -51,5 +51,5 @@ The sorting was done using following command:
 
 ## Tuesday 7/5-2019
 - Trinity was run successfully and was finished after 4h.
-- I started with taking a look at the output from Trinity 
+- Before running Maker I decided to remove some data from my home directory to create space for new files. I removed duplicated files that I created for FastQC. 
  
