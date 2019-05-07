@@ -1,4 +1,4 @@
-# Information/reflections of the Transcriptome assembly
+# Information/reflections on the Transcriptome assembly
 
 ## Preprocessing
 ### FastQC
