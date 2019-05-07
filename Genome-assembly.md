@@ -1,4 +1,5 @@
 # Information/reflections on the Genome assembly 
+This page contains information about the genome assembly part of the project.
 
 ## Canu
 The program used for performing the genome assembly was Canu. This because the data used were PacBio reads and Canu is an assembler designed for long-read sequences. By default, Canu corrects, trims and assemble the reads. Therefore I did not perform any pre-processing of the PacBio reads before running Canu. 
@@ -34,7 +35,6 @@ Command for indexing:
 After this the file was ready to be used in Pilon. The Pilon program was run using parameters --diploid and threads --4. The batch script for the run can be found under "batch_scripts" in GitHub. 
 
 The program was run using 4 cores and took 29min. 
-
 
 
 
