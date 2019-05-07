@@ -38,5 +38,9 @@ Command for sorting files:
 After this the the result was one merged and sorted .bam file that was ready to be used in Trinity. 
 
 ### Trinity
-Trinity was run to assemble the RNA reads against the reference genome that were assembled in the genome assembly. Therefore Trinity was run in 'Genome guided' mode using .bam file output from TopHat. After talking to the TAs and reading in on Trinity the parameters was set to:
-
+Trinity was run to assemble the RNA reads against the reference genome that were assembled in the genome assembly. Therefore Trinity was run in 'Genome guided' mode using .bam file output from TopHat. After talking to the TAs and reading in on Trinity the parameters/flags used were:
+- --genome_guided_bam, using the output from TopHat
+- --maxmemory 30G
+- --genome_guided_max_intron 10000, this was taken from the maximum intron length of the related species cotton
+- CPU 4
+The batch script for the run can be found under 'batch scripts'. The analysis took 4h and 2 minutes. 
