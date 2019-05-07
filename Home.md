@@ -8,3 +8,5 @@ A log containing information about what was done during each day's work.
 Information about the genome assembly, what was done and reflections on results/decisions during project progress. 
 ### Transcriptome assembly
 Information about the transcriptome assembly, what was done and reflections on results/decisions during project progress.
+### Annotation
+Information about the annotation, what was done and reflections on results/decisions during project progress.
