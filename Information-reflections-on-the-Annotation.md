@@ -1,5 +1,5 @@
 # Annotation
-This page contains information about the annotation part of the project
+This page contains information about the annotation part of the project.
 
 ## Maker
 Maker was run to annotate the genome using the genome assembly and the transcriptome assembly. The guide/pipeline used to run maker can be found here: https://reslp.github.io/blog/My-MAKER-Pipeline/. 
