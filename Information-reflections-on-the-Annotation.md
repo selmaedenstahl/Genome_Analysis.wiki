@@ -10,4 +10,4 @@ The first step of the pipeline was to use the assembled RNAseq for first prelimi
 
 This created 4 different files telling maker how to run. I edited the file 'maker_opts.ctl' in nano. By putting the path to the genome assembly file, path to the transcriptome assembly and set the flags to enable gene prediction solely on RNA. 
 
-After this a batch script was written to run maker in the same directory as the control files. The script can be found under 'batch script'.  
+After this a batch script was written to run maker in the same directory as the control files. The script can be found under 'batch scripts'.  
