@@ -61,3 +61,6 @@ The sorting was done using following command:
 - I continued following the maker guide: https://reslp.github.io/blog/My-MAKER-Pipeline/ for the second step of the analyses. The number of genes found from the output was 1005. I had zero errors. 
 - A .hmm file was created and maker was run again. For more information look in the directory "Annotation" in this wiki. 
  
+# W. 20
+## Thursday 16/5-2019
+- Maker was run again using the .hmm file provided from the last step snap. When running step 2 again/training snap from the new maker output, it said that I had 0 genes. Something had gone wrong. 
