@@ -59,7 +59,7 @@ The sorting was done using following command:
 ## Monday 13/5-2019
 - Started with the second step of maker. Talked to the TA who said that I have to be careful when running maker and make sure that I always have a backup from the result of the previous step. This because if maker crasher this can cause total loss of information from the analyses. 
 - I continued following the maker guide: https://reslp.github.io/blog/My-MAKER-Pipeline/ for the second step of the analyses. The number of genes found from the output was 1005. I had zero errors. 
-- A .hmm file was created and maker was run again. For more information look in the directory "Annotation" in this wiki. 
+- A .hmm file was created and maker was run again. For more information look in the directory "Annotation" in this wiki. Also, a backup of the output was also created before maker was run again.  
  
 # W. 20
 ## Thursday 16/5-2019
