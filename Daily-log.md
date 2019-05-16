@@ -63,4 +63,4 @@ The sorting was done using following command:
  
 # W. 20
 ## Thursday 16/5-2019
-- Maker was run again using the .hmm file provided from the last step snap. When running step 2 again/training snap from the new maker output, it said that I had 0 genes. Something had gone wrong. 
+- Maker was run again using the snap hmm file provided from the last step snap. When running step 2 again/training snap from the new maker output, it said that I had 0 genes. Something had gone wrong. 
