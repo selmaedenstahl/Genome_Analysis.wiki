@@ -71,6 +71,6 @@ The sorting was done using following command:
 - This time Maker finished after 7h. I started with taking a look at the output by redoing step 2, to extract the output and see if the number of annotated genes were still zero or if I actually got I good result. 
 - The result was the same as last time, 0 genes were annotated. I decided to proceed the pipeline of Maker without training snap.
 - The next step in the pipeline was to run Augustus. For this I needed to convert the ZFF files to GBK files. This was done by copying a script 'zff2augustus_gbk.pl' that could be found using the guide. I put the code in the same directory as the files I wanted to convert and then run the script.
-- After this I followed the guide, step 6, to 
+- After this I followed the guide, step 6, to run augustus I used Arabidopsis as my_species. I also had do make a config file. Read more under "Annotation". 
 
  
