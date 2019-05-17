@@ -65,4 +65,9 @@ The sorting was done using following command:
 ## Thursday 16/5-2019
 - Maker was run again using the snap hmm file provided from the last step snap. When running step 2 again/training snap from the new maker output, it said that I had 0 genes. Something had gone wrong. 
 - While talking to the TA he said that this was an error that they also saw last year and that he does not know what to do about it. He said that it probably has something to do with Uppmax. He said that I could try and run it again and see if it crashes again otherwise just continue doing the other steps and not train Snap. He also said to exclude GeneMark, so the last part of Maker will be Augustus and then run Maker one last time with all the flags from Snap, Augustus and so on.
-- I tried running the Maker Snap step a second time from the backup to see if the result would be any different. 
+- I tried running the Maker Snap step a second time from the backup to see if the result would be any different.
+
+## Friday 17/5-2019
+- This time Maker finished after 7h. I started with taking a look at the output by redoing step 2, to extract the output and see if the number of genes were still zero or if I actually got I good result. 
+- 
+ 
