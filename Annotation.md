@@ -18,6 +18,8 @@ The second step was performed in the same way as in the guide mentioned in step 
 **Step 3.**
 The path to the created .hmm-file was put in the controle file 'maker_opts.ctl' in the line 'snaphmm='. After this maker was run a second time in the directory of the controle files and the first maker output. 
 
+**Step 3.**
+
 
 
  
