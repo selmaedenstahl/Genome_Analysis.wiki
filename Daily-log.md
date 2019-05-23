@@ -71,6 +71,18 @@ The sorting was done using following command:
 - This time Maker finished after 7h. I started with taking a look at the output by redoing step 2, to extract the output and see if the number of annotated genes were still zero or if I actually got I good result. 
 - The result was the same as last time, 0 genes were annotated. I decided to proceed the pipeline of Maker without training snap.
 - The next step in the pipeline was to run Augustus. For this I needed to convert the ZFF files to GBK files. This was done by copying a script 'zff2augustus_gbk.pl' that could be found using the guide. I put the code in the same directory as the files I wanted to convert and then run the script.
-- After this I followed the guide, step 6, to run augustus I used Arabidopsis as my_species. I also had do make a config file. Read more under "Annotation". 
+- After this I followed the guide, step 6, to run augustus I used Arabidopsis as my_species. I also had do make a config file. Read more under "Annotation".
+- I ran the different steps for Augustus, copied the config file from project augustus folder, and then run the step of augustus optimization in batch, the script for this can be found under "batch_scripts".
+- I tried running augustus one time and got time out after 10h. I ran it a second time for 20h hours and again got failed in time out. By now I did not know what to do and I had to ask for help on how to proceed with the maker step. 
+
+# W. 21
+## Monday 20/5-2019
+- After talking to TA I decided to start over with the maker step since my genome was totally splitted up and it found so many more genes that was expected, probably because of the bad genome assembly
+- I started over with Maker from step one with a the downloaded scaffold 11 from NCBI. But the same thing happened again at step 2, it showed zero genes. The same thing also happened when I tried to run Augustus I got failed because of time out after 10h. 
+
+## Thursday 23/5-2019
+- After several steps of trying to make SNAP and Augustus to work, I asked the TA for advice and he said to proceed with the differential expression with the help of the annotated scaffold from NCBI, it could be found in the following link 'https://www.ncbi.nlm.nih.gov/nuccore/1243892975'.
+- Before proceeding with the differential expression, the software EggNOG was run to see what kind of proteins were present in the scaffold. I took the proteins from the same page as before and downloaded both the proteins and the annotation for scaffold 11 in NCBI.
+- EggNOG was run online here 'http://eggnogdb.embl.de/#/app/emapper'. 
 
  
