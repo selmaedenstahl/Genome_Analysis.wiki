@@ -84,8 +84,10 @@ The sorting was done using following command:
 - After several steps of trying to make SNAP and Augustus to work, I asked the TA for advice and he said to proceed with the differential expression with the help of the annotated scaffold from NCBI, it could be found in the following link 'https://www.ncbi.nlm.nih.gov/nuccore/1243892975'.
 - Before proceeding with the differential expression, the software EggNOG was run to see what kind of proteins were present in the scaffold. I took the proteins from the same page as before and downloaded both the proteins and the annotation for scaffold 11 in NCBI.
 - EggNOG was run online here 'http://eggnogdb.embl.de/#/app/emapper'. 
-- In HtSeq I had to use mapped RNA-seq reads against my reference genome. I had to redo the mapping, but this time against the NCBI-scaffold genome in order for it to give a understandable result in the differential expression. 
-- For this I removed all the TopHat files to my local computer and started over with the TopHat step. 
+- In HtSeq I had to use mapped RNA-seq reads against my reference genome. I had to redo the mapping using TopHat, but this time against the NCBI-scaffold genome in order for it to give a understandable result in the differential expression. 
+- For this I removed all the TopHat files to my local computer and started over with the TopHat step. Then I indexed the scaffold 11 taken from NCBI. Then I ran the topcoat_alignment batch script with new paths to the files.
+
+## Friday 24/5-2019
 - 
 
  
