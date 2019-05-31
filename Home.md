@@ -12,6 +12,6 @@ Information about the differential expression including methods, results and dis
 ### Biological interpretation
 Information about the biological interpretation including methods, results and discussion.
 ### Daily log
-A log containing information about what was done during each day's work.
+A log containing information about what was done during each days work.
 ### References
 References to papers and articles 
