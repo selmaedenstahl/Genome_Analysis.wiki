@@ -14,4 +14,4 @@ Information about the biological interpretation including methods, results and d
 ### 7. Daily log
 A log containing information about what was done during each days work.
 ### 8. References
-References to papers and articles 
+References to papers and articles used in during the project. 
